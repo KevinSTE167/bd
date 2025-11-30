@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="localhost.AutoTuneETL"
+  DTS:DTSID="{94875088-0273-42BA-90F9-47F79CA01627}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=AutoTuneETL;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-proyecto DB_ETL-{94875088-0273-42BA-90F9-47F79CA01627}localhost.AutoTuneETL;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
